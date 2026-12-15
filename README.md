@@ -12,3 +12,6 @@ djebbar meriem anfel
 
 ## Licence
 MIT
+
+## Methode
+Le taux de croissance est calcule sur la phase exponentielle.
